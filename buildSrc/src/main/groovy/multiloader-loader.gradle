@@ -12,15 +12,6 @@ configurations {
 }
 
 dependencies {
-    compileOnly(project(':Common')) {
-        capabilities {
-            requireCapability "$group:$mod_id"
-        }
-        def loaderAttribute = Attribute.of('io.github.mcgradleconventions.loader', String)
-        attributes {
-            attribute(loaderAttribute, 'common')
-        }
-    }
     commonJava project(path: ':Common', configuration: 'commonJava')
     commonResources project(path: ':Common', configuration: 'commonResources')
 }
