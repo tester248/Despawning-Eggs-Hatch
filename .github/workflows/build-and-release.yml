@@ -17,7 +17,7 @@ jobs:
           distribution: 'temurin'
           java-version: '21'
       - name: Build Fabric
-        run: ./gradlew :Fabric:build -x :Forge:syncMavenizerForForge12111_6101 --no-daemon
+        run: bash ./gradlew :Fabric:build -x :Forge:syncMavenizerForForge12111_6101 --no-daemon
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
@@ -36,7 +36,7 @@ jobs:
           distribution: 'temurin'
           java-version: '21'
       - name: Build Fabric
-        run: ./gradlew :Fabric:build -x :Forge:syncMavenizerForForge12111_6101 --no-daemon
+        run: bash ./gradlew :Fabric:build -x :Forge:syncMavenizerForForge12111_6101 --no-daemon
       - name: Create Release
         id: create_release
         uses: actions/create-release@v1
