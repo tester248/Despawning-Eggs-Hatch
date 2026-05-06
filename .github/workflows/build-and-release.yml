@@ -1,5 +1,11 @@
 name: Build and Release
 
+# Grant the workflow permissions required to create releases and upload assets
+permissions:
+  contents: write
+  packages: write
+  actions: read
+
 on:
   push:
     branches: [ 'build-setup' ]
